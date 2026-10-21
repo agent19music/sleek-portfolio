@@ -61,7 +61,7 @@ export default function ProfileHeader({
             </button>
           )}
         </div>
-        <p className="border-t border-border px-4 py-2 font-[family-name:var(--font-geist-pixel-circle)] text-xs text-foreground sm:text-sm">{title}</p>
+        <p className="px-4 pb-3 pt-0 font-sans text-sm font-medium leading-5 text-foreground/75 sm:text-base">{title}</p>
       </div>
     </header>
   )
