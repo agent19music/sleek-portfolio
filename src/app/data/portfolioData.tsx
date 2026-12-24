@@ -7,7 +7,7 @@ export const DATA = {
   description:
     "Software Engineer. I love building beautiful and efficient things that serve humanity.",
   summary:
-    "Cracked, creative full-stack software engineer. High taste in UI/UX. Currently building Uzski Corp, a software development, design and brand consulting company. Welcome to my slice of the internet. I appreciate the visit.",
+    "I build web, mobile, and AI systems, with careful attention to interface design. I own and run Uzski Corp, a software development, design, and brand consulting company. Welcome to my slice of the internet. I appreciate the visit.",
   skills: [
     "Python",
     "Typescript",

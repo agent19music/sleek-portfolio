@@ -22,6 +22,7 @@ import GitHubActivity from './GitHubActivity'
 import AboutMe from './AboutMe'
 import SpotifyPlayer from './SpotifyPlayer'
 import { DATA } from '@/app/data/portfolioData'
+import { withUzskiCorpLink } from './UzskiCorpLink'
 
 
 export default function NewHeroSection() {
@@ -49,7 +50,7 @@ export default function NewHeroSection() {
           <Reveal delay={0.2}>
             <ProfileHeader
               name={DATA.name}
-              title="Software Engineer • Full-stack"
+              title="Software Engineer • Web, Mobile & AI"
               profileImage="https://pub-c6a134c8e1fd4881a475bf80bc0717ba.r2.dev/seanpfpnobg.webp"
             />
           </Reveal>
@@ -62,12 +63,12 @@ export default function NewHeroSection() {
               {/* Current Role Section */}
               <Reveal delay={0.1}>
                   <ContentSection
-                    subtitle="Software Engineer • Full-stack "
+                    subtitle="Software Engineer • Web, Mobile & AI"
                     title=""
                     className="mt-6"
                   >
                     <ContentParagraph className="mb-0 text-base sm:text-lg">
-                      {DATA.summary}
+                      {withUzskiCorpLink(DATA.summary)}
                     </ContentParagraph>
                   </ContentSection>
               </Reveal>
